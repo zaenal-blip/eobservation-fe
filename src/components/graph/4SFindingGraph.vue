@@ -13,15 +13,15 @@
                 <td>
                   <div class="card" style="width: 20px;height: 20px;background-color: #B91C1B;"></div>
                 </td>
-                <td>: Problem</td>
+                <td>Problem</td>
                 <td>
                   <div class="card" style="width: 20px;height: 20px;background-color: #16803C;"></div>
                 </td>
-                <td>: Closed</td>
+                <td>Closed</td>
                 <td>
                   <div class="card" style="width: 20px;height: 20px;background-color: #A16207;"></div>
                 </td>
-                <td>: Remain</td>
+                <td>Remain</td>
               </tr>
             </table>
           </div>

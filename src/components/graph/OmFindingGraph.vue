@@ -13,11 +13,11 @@
                 <td>
                   <div class="card" style="width: 20px;height: 20px;background-color: #b91c1c;"></div>
                 </td>
-                <td>: Red Tag</td>
+                <td>Red Tag</td>
                 <td>
                   <div class="card" style="width: 20px;height: 20px;background-color: #e5e5e5;"></div>
                 </td>
-                <td>: White Tag</td>
+                <td>White Tag</td>
               </tr>
             </table>
           </div>

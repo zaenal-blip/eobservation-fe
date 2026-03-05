@@ -17,47 +17,52 @@ $enable-rtl: true;
 @import "custom";
 
 // custom css
-.horizontal-scrollable  { 
-    overflow-x: scroll;   
-    overflow-y: visible;
-}  
+.horizontal-scrollable {
+  overflow-x: scroll;
+  overflow-y: visible;
+}
 
 /* ===== Scrollbar CSS ===== */
 @mixin hideScrollbar {
+
   // https://blogs.msdn.microsoft.com/kurlak/2013/11/03/hiding-vertical-scrollbars-with-pure-css-in-chrome-ie-6-firefox-opera-and-safari/
   // There is a CSS rule that can hide scrollbars in Webkit-based browsers (Chrome and Safari).
   &::-webkit-scrollbar {
     width: 0 !important
   }
+
   // There is a CSS rule that can hide scrollbars in IE 10+.
   -ms-overflow-style: none;
-  
+
   // Use -ms-autohiding-scrollbar if you wish to display on hover.
   // -ms-overflow-style: -ms-autohiding-scrollbar;
-  
+
   // There used to be a CSS rule that could hide scrollbars in Firefox, but it has since been deprecated.
   scrollbar-width: none;
 }
 
-  .chart-wrapper {
-    background-color: #eaeaea;
-  }
+.chart-wrapper {
+  background-color: #eaeaea;
+}
 
-  .circle-fill { 
-      width: 20px;
-      height: 20px;
-      background-color: #0ea5e9;
-      border-radius: 100%;
-  }
-  .fill-overlay {
-    width: 20px;
-      height: 20px;
-      background-color: #bae6fd;
-      border-radius: 100%;
-  }
+.circle-fill {
+  width: 20px;
+  height: 20px;
+  background-color: #0ea5e9;
+  border-radius: 100%;
+}
+
+.fill-overlay {
+  width: 20px;
+  height: 20px;
+  background-color: #bae6fd;
+  border-radius: 100%;
+}
 
 td,
 th,
 tr {
   border: 1px solid #eaeaea;
 }
+
+//eaeaea

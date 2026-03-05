@@ -75,12 +75,12 @@
 </template>
 
 <script>
-import { GET_USERS, POST_USER, PUT_USER } from '@/store/modules/user.module'
-import { GET_LINES } from '@/store/modules/line.module'
+import ROLE_MOCK from "@/mocks/role.mock"
 import { GET_GROUP } from '@/store/modules/group.module'
-import { mapGetters } from 'vuex'
+import { GET_LINES } from '@/store/modules/line.module'
+import { GET_USERS, POST_USER, PUT_USER } from '@/store/modules/user.module'
 import Swal from 'sweetalert2'
-import ROLE_MOCK from "@/mocks/role.mock";
+import { mapGetters } from 'vuex'
 
 
 export default {

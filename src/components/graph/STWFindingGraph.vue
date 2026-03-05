@@ -13,19 +13,19 @@
                 <td>
                   <div class="card" style="width: 20px;height: 20px;background-color: #84FFCF;"></div>
                 </td>
-                <td>: Observation</td>
+                <td>Observation</td>
                 <td>
                   <div class="card" style="width: 20px;height: 20px;background-color: #008FFB;"></div>
                 </td>
-                <td>: Member Voice</td>
+                <td>Member Voice</td>
                 <td>
                   <div class="card" style="width: 20px;height: 20px;background-color: #FE4560;"></div>
                 </td>
-                <td>: Focus Theme</td>
+                <td>Focus Theme</td>
                 <td>
                   <div class="card" style="width: 20px;height: 20px;background-color: #FEAF1A;"></div>
                 </td>
-                <td>: Henkaten</td>
+                <td>Henkaten</td>
               </tr>
             </table>
           </div>

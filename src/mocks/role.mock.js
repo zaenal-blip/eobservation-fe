@@ -1,31 +1,36 @@
 const ROLE_MOCK = [
-    
+
     {
         role: 0,
-        label:'No Role'
-    },{
+        label: 'No Role'
+    },
+    {
         role: 1,
-        label:'TM'
+        label: 'Vokasi'
     },
     {
         role: 2,
-        label:'TL'
+        label: 'TM'
     },
     {
         role: 3,
-        label:'GL'
+        label: 'TL'
     },
-     {
+    {
         role: 4,
-        label:'SH'
+        label: 'GL'
     },
-     {
+    {
         role: 5,
-        label:'DpH'
+        label: 'SH'
     },
-     {
+    {
         role: 6,
-        label:'DH'
+        label: 'DpH'
+    },
+    {
+        role: 7,
+        label: 'DH'
     }
 ]
 
